@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>LeChat</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="app">
+  <aside class="sidebar">
+    <h1>LeChat</h1>
+    <button onclick="newChat()">+ New Chat</button>
+
+    <h3>Previous chats</h3>
+    <div id="chatList"></div>
+  </aside>
+
+  <main class="main">
+    <div class="topbar">
+      <div>
+        <strong id="chatTitle">New Chat</strong>
+        <p>Local AI brain: Phi-3 / Ollama</p>
+      </div>
+
+      <select id="brain">
+        <option value="phi3" selected>Phi-3</option>
+      </select>
+    </div>
+
+    <div id="chat"></div>
+
+    <div class="input-area">
+      <input id="input" placeholder="Message LeChat..." />
+      <button onclick="sendMessage()">➤</button>
+    </div>
+  </main>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
